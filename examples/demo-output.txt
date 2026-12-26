@@ -1,0 +1,16 @@
+SYNTHETIC PRODUCT AND RESULTS, REAL BASELINE
+
+Fact F1   Finds duplicate photos on your own computer (README)
+Fact F2   Built after collecting 60,000 photos from 3 old phones (maker)
+Fact F3   Cannot compare videos yet (maker)
+
+Tagline   42 of 60 characters
+Cut       5,000 people: not in the facts
+
+Plan L1   20 installs in 7 days, recorded before launch
+5 hours   3 points: no reading 72 hours or more after launch, so it cannot be compared yet
+7 days    4 points: more than 81% of 4,795 Show HN posts, median 2
+          measured 2026-12-26, posts from 2026-11-25 to 2026-12-23
+Goal      23 installs: met
+
+Each launch is one result. It does not show which title, day or time works.

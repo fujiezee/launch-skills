@@ -1,6 +1,6 @@
 # 001: Launch skills for Show HN and Product Hunt
 
-Status: draft, waiting for the user's confirmation
+Status: confirmed, in progress
 
 ## Goal
 
@@ -150,7 +150,7 @@ not that the space is open.
 
 Nothing to start. A real launch later would be the best test.
 
-## Proposed defaults
+## Confirmed defaults
 
 - Repository name `launch-skills`, MIT license, no product promotion
 - English README as the main one, with `README.zh-CN.md`

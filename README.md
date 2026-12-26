@@ -1,3 +1,105 @@
 # launch-skills
 
-Agent skills for launching a product on Show HN and Product Hunt. In development.
+English | [简体中文](README.zh-CN.md)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
+  <img src="assets/hero-light.png" alt="Is it ready? Find out before you launch. Of 4,795 recent Show HN posts, half got 2 points or fewer, 5.9% got 10 or more, and 72% got no comments.">
+</picture>
+
+Agent skills for launching on Show HN and Product Hunt. They check whether a
+product is ready, prepare from facts, and read the result without guessing.
+
+```text
+/plugin marketplace add fujiezee/launch-skills
+/plugin install launch-skills@launch-skills
+```
+
+Then ask: *"Should I launch this repository on Show HN or Product Hunt?"*
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/loop-dark.png">
+  <img src="assets/loop-light.png" alt="Decide for each site, prepare from facts, launch it yourself, and compare the result with the goal you set.">
+</picture>
+
+Try it on a made-up product: `python3 examples/demo.py`.
+
+## Skills
+
+| Skill | Ask it to |
+|---|---|
+| `launch-fit` | Decide for each site: launch, fix something first, or not a fit |
+| `launch-prep` | Collect facts, find gaps, draft a Product Hunt listing, or check your Show HN post |
+| `launch-replies` | Prepare for hard questions and understand the comments you get |
+| `launch-review` | Compare the result with your goal and with other Show HN posts |
+
+## You write the Hacker News text
+
+Hacker News [bans](https://news.ycombinator.com/newsguidelines.html) generated
+text in posts, and generated or AI-edited text in comments. So the skills give
+you facts, an order, questions, and a list of problems, but no wording. They
+also do not polish posts, which is stricter than the rule.
+
+For Product Hunt they can write a draft. Its public rules, as far as we could
+read them, do not mention AI-written text.
+
+## What it will not do
+
+Post, comment, or vote for you. Ask people for votes. Write comments for
+pretend users. Get around account limits or the relaunch window. Predict a rank.
+
+## Other ways to install
+
+Codex:
+
+```bash
+codex plugin marketplace add fujiezee/launch-skills
+codex plugin add launch-skills@launch-skills
+```
+
+Any agent that reads `SKILL.md`, all skills or one:
+
+```bash
+npx skills add fujiezee/launch-skills
+npx skills add fujiezee/launch-skills --skill launch-fit
+```
+
+The tool needs Python 3.9 or later and no packages. The skills use no login and
+no browser automation, and the tool never connects to the network.
+
+## Data
+
+Facts, plans, and results stay in `~/.launch-skills` (or `$LAUNCH_SKILLS_HOME`).
+The text you share is also seen by the AI agent you use.
+
+## What it knows, and what it does not
+
+- The Show HN baseline covers one four-week period and shows its date. It
+  describes typical results; it does not explain them.
+- There is no baseline for Product Hunt. Results are compared with your own goal.
+- One launch is one result. The skills will not tell you that a title or a day
+  works.
+- Site rules were read on 2026-12-27, with links: [site rules](shared/references/site-rules.md).
+  Product Hunt's commenting guidelines could not be read.
+- It has not been used for a real launch yet. Test cases and answers: [evals](evals).
+
+## More skills
+
+- [x-skills](https://github.com/fujiezee/x-skills): predict each X (Twitter)
+  post, check the real numbers, and keep what works for your account.
+- [reddit-skills](https://github.com/fujiezee/reddit-skills): check a
+  community's rules before you post on Reddit, and learn from what gets removed.
+- [xiaohongshu-skills](https://github.com/fujiezee/xiaohongshu-skills): turn real
+  experience into Xiaohongshu (RedNote) notes, and learn from your own numbers.
+
+## Development
+
+```bash
+python3 tools/sync.py                    # after editing shared/
+python3 -m unittest discover -s tests
+python3 tools/build_baseline.py          # measure Show HN again, then run sync.py
+python3 evals/run.py fit                 # also: triggers, hn, ph, review; uses your Claude account
+python3 tools/render_images.py           # redraw the images, needs Chrome
+```
+
+MIT license.
