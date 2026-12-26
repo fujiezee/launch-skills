@@ -1,0 +1,20 @@
+{
+  "name": "launch-skills",
+  "interface": {
+    "displayName": "Launch Skills"
+  },
+  "plugins": [
+    {
+      "name": "launch-skills",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
