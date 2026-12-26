@@ -1,0 +1,20 @@
+{
+  "name": "launch-skills",
+  "description": "Four agent skills for launching on Show HN and Product Hunt: decide if it is ready, prepare from facts, answer questions, and read the result.",
+  "version": "0.1.0",
+  "author": {
+    "name": "fujiezee",
+    "url": "https://github.com/fujiezee"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/fujiezee/launch-skills",
+  "repository": "https://github.com/fujiezee/launch-skills",
+  "keywords": [
+    "show-hn",
+    "hacker-news",
+    "product-hunt",
+    "launch",
+    "open-source",
+    "agent-skills"
+  ]
+}

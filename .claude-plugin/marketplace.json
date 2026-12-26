@@ -1,0 +1,20 @@
+{
+  "name": "launch-skills",
+  "owner": {
+    "name": "fujiezee",
+    "url": "https://github.com/fujiezee"
+  },
+  "metadata": {
+    "description": "Four agent skills for launching on Show HN and Product Hunt: decide if it is ready, prepare from facts, answer questions, and read the result."
+  },
+  "plugins": [
+    {
+      "name": "launch-skills",
+      "source": "./",
+      "description": "Four agent skills for launching on Show HN and Product Hunt: decide if it is ready, prepare from facts, answer questions, and read the result.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "productivity"
+    }
+  ]
+}
