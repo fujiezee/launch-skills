@@ -70,7 +70,7 @@ npx skills add fujiezee/launch-skills --skill launch-fit
 - Product Hunt 没有对照数据，只和你自己的目标比。
 - 一次首发只是一个结果。skill 不会告诉你哪种标题或哪一天有效。
 - 网站规则读于 2026-12-27，附链接：[网站规则](shared/references/site-rules.md)。Product Hunt 的评论规则没能读到。
-- 还没有用在真实的首发上。测试用例和回答见 [evals](evals)。
+- 这是新项目。工具本身测过，但检查 agent 是否照做的[用例](evals)还没跑，也没有用在真实的首发上。
 
 ## 更多 skills
 
