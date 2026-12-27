@@ -92,6 +92,8 @@ The text you share is also seen by the AI agent you use.
   community's rules before you post on Reddit, and learn from what gets removed.
 - [xiaohongshu-skills](https://github.com/fujiezee/xiaohongshu-skills): turn real
   experience into Xiaohongshu (RedNote) notes, and learn from your own numbers.
+- [interview-skills](https://github.com/fujiezee/interview-skills): plan customer
+  interviews, keep quotes checked word for word, and count what people did.
 
 ## Development
 
