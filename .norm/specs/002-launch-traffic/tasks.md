@@ -6,4 +6,4 @@
 - [x] Unit tests, and a try with the real traffic of one repository
 - [x] READMEs in English and Chinese
 - [ ] Evals (cases written; needs a signed-in Claude Code)
-- [ ] Published
+- [x] Published
