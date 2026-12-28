@@ -1,6 +1,6 @@
 {
-  "featureDirectory": ".norm/specs/001-launch-check",
-  "feature": "001-launch-check",
-  "branch": "feat/launch-check",
+  "featureDirectory": ".norm/specs/002-launch-traffic",
+  "feature": "002-launch-traffic",
+  "branch": "feat/launch-traffic",
   "source": "norm-do"
 }

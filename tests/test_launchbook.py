@@ -206,8 +206,81 @@ class Repository(unittest.TestCase):
         load = lambda p: json.loads((ROOT / p).read_text(encoding="utf-8"))
         claude, codex = load(".claude-plugin/plugin.json"), load(".codex-plugin/plugin.json")
         market = load(".claude-plugin/marketplace.json")["plugins"][0]
-        self.assertEqual({claude["version"], codex["version"], market["version"]}, {"0.1.0"})
+        self.assertEqual({claude["version"], codex["version"], market["version"]}, {"0.2.0"})
         self.assertEqual({claude["name"], codex["name"], market["name"], load(".agents/plugins/marketplace.json")["plugins"][0]["name"]}, {"launch-skills"})
+
+
+class Traffic(Case):
+    def answer(self, kind, counts, last=None):
+        """GitHub's format: one entry per day, the last one today."""
+        last = last or self.clock.date()
+        days = [{"timestamp": f"{last - dt.timedelta(days=len(counts) - 1 - i)}T00:00:00Z", "count": c, "uniques": min(c, 1)} for i, c in enumerate(counts)]
+        path = self.home.parent / f"{kind}.json"
+        path.write_text(json.dumps({"count": sum(counts), "uniques": 1, kind: days}), encoding="utf-8")
+        return path
+
+    def save(self, counts, kind="views", **kw):
+        return self.run_tool("traffic-add", "O/Repo", f"--{kind}", self.answer(kind, counts), **kw)
+
+    def test_readings_merge_and_partial_day_grows(self):
+        self.save([0, 5, 2])
+        self.clock += 24 * HOUR
+        self.save([5, 9, 1])
+        v = self.run_tool("traffic", "https://github.com/o/repo")["views"]
+        self.assertEqual([(d["count"], d["complete"]) for d in v["days"]], [(5, True), (9, True), (1, False)])
+
+    def test_day_that_just_ended_is_not_complete(self):
+        self.clock = dt.datetime(2026, 12, 29, 1, tzinfo=b.UTC)
+        self.run_tool("traffic-add", "o/repo", "--views", self.answer("views", [5, 5], last=dt.date(2026, 12, 28)))
+        self.assertEqual([d["complete"] for d in self.run_tool("traffic", "o/repo")["views"]["days"]], [True, False])
+
+    def test_gap_is_reported(self):
+        self.save([1] * 14)
+        self.clock += 16 * 24 * HOUR
+        self.save([1] * 14)
+        self.assertEqual(self.run_tool("traffic", "o/repo")["views"]["missing_days"], ["2026-12-29", "2026-12-30"])
+
+    def test_read_again_in_time_leaves_no_gap(self):
+        due = self.save([1] * 14)["read_again_before"]
+        self.clock = dt.datetime.fromisoformat(due + "T12:00:00+00:00")
+        self.save([1] * 14)
+        self.assertEqual(self.run_tool("traffic", "o/repo")["views"]["missing_days"], [])
+
+    def test_before_and_after_a_launch(self):
+        plan = self.launch()
+        self.save([1] * 14)
+        self.clock += 7 * 24 * HOUR
+        self.save([3] * 8)
+        v = self.run_tool("traffic", "o/repo", "--plan", plan)["views"]
+        self.assertEqual((v["before"]["count"], v["after"]["count"]), (7, 21))
+
+    def test_unfinished_week_gives_no_number(self):
+        self.save([1] * 14)
+        v = self.run_tool("traffic", "o/repo", "--since", "2026-12-25")["views"]
+        self.assertEqual((v["after"]["complete"], v["after"]["count"]), (False, None))
+
+    def test_unique_visitors_are_never_added_up(self):
+        self.save([4] * 14)
+        self.clock += 24 * HOUR
+        self.save([4] * 14)
+        v = self.run_tool("traffic", "o/repo", "--since", "2026-12-22")["views"]
+        self.assertEqual(v["after"]["highest_uniques_in_a_day"], 1)
+
+    def test_referrers_stars_and_bad_input(self):
+        path = self.home.parent / "r.json"
+        path.write_text('[{"referrer": "news.ycombinator.com", "count": 9, "uniques": 7}]', encoding="utf-8")
+        self.run_tool("traffic-add", "o/repo", "--referrers", path, "--stars", 3)
+        r = self.run_tool("traffic", "o/repo")
+        self.assertEqual((r["referrers"][0]["top"][0]["uniques"], r["stars"][0]["stars"]), (7, 3))
+        self.run_tool("traffic-add", "o/repo", fails="at least one")
+        self.run_tool("traffic-add", "repo", "--stars", 1, fails="owner/name")
+        self.run_tool("traffic-add", "o/repo", "--clones", self.answer("views", [1]), fails="not GitHub's answer for clones")
+        self.run_tool("traffic", "o/other", fails="known: o/repo")
+
+    def test_plans_still_work_beside_traffic(self):
+        self.save([1])
+        self.launch()
+        self.assertEqual(self.run_tool("review")["launches"], 1)
 
 
 if __name__ == "__main__":
