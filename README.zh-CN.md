@@ -31,6 +31,7 @@
 | `launch-prep` | 收集事实、找出缺口、起草 Product Hunt 文案，或检查你写的 Show HN |
 | `launch-replies` | 为难答的问题做准备，看懂收到的评论 |
 | `launch-review` | 把结果和你的目标、其他 Show HN 帖子比较 |
+| `launch-traffic` | 保存仓库的 GitHub 流量（GitHub 只保留 14 天），比较发布前后各一周 |
 
 ## Hacker News 的文字由你自己写
 
@@ -58,7 +59,7 @@ npx skills add fujiezee/launch-skills
 npx skills add fujiezee/launch-skills --skill launch-fit
 ```
 
-工具需要 Python 3.9 或更高版本，不用装别的包。这些 skill 不需要登录，也不操作浏览器；工具本身不联网。
+工具需要 Python 3.9 或更高版本，不用装别的包。这些 skill 不操作浏览器，工具本身不联网。只有 `launch-traffic` 需要登录：它用 GitHub 的 `gh` 工具读取你仓库的数据。
 
 ## 数据
 
@@ -68,6 +69,8 @@ npx skills add fujiezee/launch-skills --skill launch-fit
 
 - Show HN 的对照数据只覆盖四周，并标明日期。它说明一般结果是什么样，不解释原因。
 - Product Hunt 没有对照数据，只和你自己的目标比。
+- 克隆数不等于用户数，GitHub 也没说明是否排除机器人和自动测试。`launch-traffic` 每次显示时都会提醒。
+- 它不会自动运行，只在你要求时保存流量。
 - 一次首发只是一个结果。skill 不会告诉你哪种标题或哪一天有效。
 - 网站规则读于 2026-12-27，附链接：[网站规则](shared/references/site-rules.md)。Product Hunt 的评论规则没能读到。
 - 这是新项目。工具本身测过，但检查 agent 是否照做的[用例](evals)还没跑，也没有用在真实的首发上。

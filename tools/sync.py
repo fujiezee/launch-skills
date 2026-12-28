@@ -8,13 +8,14 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-GROUND, SITES, RESULTS, BASELINE = (f"references/{n}" for n in (
-    "ground-rules.md", "site-rules.md", "reading-results.md", "show-hn-baseline.json"))
+GROUND, SITES, RESULTS, TRAFFIC, BASELINE = (f"references/{n}" for n in (
+    "ground-rules.md", "site-rules.md", "reading-results.md", "traffic.md", "show-hn-baseline.json"))
 BOOK = "scripts/launchbook.py"
 NEEDS = {
     "launch-fit": [GROUND, SITES, BASELINE, BOOK],
     "launch-prep": [GROUND, SITES, BOOK],
     "launch-replies": [GROUND, SITES, BOOK],
+    "launch-traffic": [GROUND, TRAFFIC, BOOK],
     "launch-review": [GROUND, RESULTS, BASELINE, BOOK],
 }
 

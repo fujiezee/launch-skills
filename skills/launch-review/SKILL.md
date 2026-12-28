@@ -1,6 +1,6 @@
 ---
 name: launch-review
-description: "Read the result of a Show HN (Hacker News) or Product Hunt launch: compare it with other Show HN posts of the period and with the goal set before, and say what it does and does not show. Use for \"how did my Show HN do\", \"my Product Hunt launch flopped\", \"is 5 points on Hacker News bad\", \"was my Show HN hidden\", \"复盘我的 Product Hunt 发布\", \"我的 Show HN 没人理\", \"Show HN 只有 3 分正常吗\". Not for deciding whether to launch (launch-fit), incident reviews, or results on Reddit, X, or Xiaohongshu."
+description: "Read the result of a Show HN (Hacker News) or Product Hunt launch: compare it with other Show HN posts of the period and with the goal set before, and say what it does and does not show. Use for \"how did my Show HN do\", \"my Product Hunt launch flopped\", \"is 5 points on Hacker News bad\", \"was my Show HN hidden\", \"复盘我的 Product Hunt 发布\", \"我的 Show HN 没人理\", \"Show HN 只有 3 分正常吗\". Not for deciding whether to launch (launch-fit), GitHub views and clones (launch-traffic), incident reviews, or results on Reddit, X, or Xiaohongshu."
 ---
 
 # Launch Review

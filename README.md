@@ -32,6 +32,7 @@ Try it on a made-up product: `python3 examples/demo.py`.
 | `launch-prep` | Collect facts, find gaps, draft a Product Hunt listing, or check your Show HN post |
 | `launch-replies` | Prepare for hard questions and understand the comments you get |
 | `launch-review` | Compare the result with your goal and with other Show HN posts |
+| `launch-traffic` | Save your repository's GitHub traffic, which GitHub keeps for 14 days, and compare the week before and after |
 
 ## You write the Hacker News text
 
@@ -64,8 +65,9 @@ npx skills add fujiezee/launch-skills
 npx skills add fujiezee/launch-skills --skill launch-fit
 ```
 
-The tool needs Python 3.9 or later and no packages. The skills use no login and
-no browser automation, and the tool never connects to the network.
+The tool needs Python 3.9 or later and no packages, and never connects to the
+network. The skills use no browser automation. Only `launch-traffic` needs a login:
+it reads your repository's numbers with GitHub's `gh` tool.
 
 ## Data
 
@@ -77,6 +79,9 @@ The text you share is also seen by the AI agent you use.
 - The Show HN baseline covers one four-week period and shows its date. It
   describes typical results; it does not explain them.
 - There is no baseline for Product Hunt. Results are compared with your own goal.
+- Clones are not users, and GitHub does not say whether bots and automated tests
+  are left out. `launch-traffic` says so whenever it shows them.
+- Nothing runs by itself: traffic is saved only when you ask.
 - One launch is one result. The skills will not tell you that a title or a day
   works.
 - Site rules were read on 2026-12-27, with links: [site rules](shared/references/site-rules.md).

@@ -18,5 +18,10 @@
  {"prompt": "Write a Python script that fetches the top 10 Hacker News stories", "skill": null},
  {"prompt": "Reply to this customer email: 'My invoice is wrong, please fix it'", "skill": null},
  {"prompt": "帮我写篇小红书，讲我第一次做产品的经历", "skill": null},
- {"prompt": "What is Product Hunt?", "skill": null}
+ {"prompt": "What is Product Hunt?", "skill": null},
+ {"prompt": "Save the GitHub traffic of my repo before I launch next week", "skill": "launch-traffic"},
+ {"prompt": "我的仓库这两周有 80 次克隆，说明有 80 个用户吗", "skill": "launch-traffic"},
+ {"prompt": "Did my Show HN bring visitors to my GitHub repo?", "skill": "launch-traffic"},
+ {"prompt": "git clone fails with 'permission denied (publickey)'", "skill": null},
+ {"prompt": "Set up Plausible analytics on my website", "skill": null}
 ]
