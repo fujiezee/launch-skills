@@ -100,6 +100,8 @@ The text you share is also seen by the AI agent you use.
   experience into Xiaohongshu (RedNote) notes, and learn from your own numbers.
 - [interview-skills](https://github.com/fujiezee/interview-skills): plan customer
   interviews, keep quotes checked word for word, and count what people did.
+- [appstore-skills](https://github.com/fujiezee/appstore-skills): check an app
+  against Apple's review guidelines, and answer a rejection with checked quotes.
 
 ## Development
 
