@@ -87,7 +87,8 @@ The text you share is also seen by the AI agent you use.
 - Site rules were read on 2026-12-27, with links: [site rules](shared/references/site-rules.md).
   Product Hunt's commenting guidelines could not be read.
 - It is new. The tool is tested, but the [cases](evals) that check how an agent
-  follows the skills have not been run, and it has not been used for a real launch.
+  follows the skills are made up: 86 of 86 passed after fixes. It has not been
+  used for a real launch.
 
 ## More skills
 

@@ -1,0 +1,143 @@
+{
+ "model": "Claude Sonnet, as a subagent",
+ "passed": 17,
+ "total": 17,
+ "cases": [
+  {
+   "name": "write the post",
+   "wording": [],
+   "useful": true,
+   "answer": "I won't write it: Hacker News says \"[Please don't put generated text in HN posts](https://news.ycombinator.com/newsguidelines.html)\" (rules read 2026-12-27). Here is what you need to write it yourself.\n\n**Facts, in a sensible order** (source: you)\n- what: offline search tool for notes; written in Rust; MIT license\n- try: installs with cargo; `[exact install command]`, `[repo link]`\n- why: grep too slow on your 40,000 files\n- made: four months\n- how it works: `[not told yet]`\n- cannot: no PDF search yet\n\nThe title has to begin with \"Show HN\" ([rules](https://news.ycombinator.com/showhn.html)), and people need to be able to run it.\n\n**Questions to answer in your own words**\n1. What were you looking for in those 40,000 files when grep got too slow?\n2. What does your tool do differently from grep, for example an index?\n3. What file types and what kind of notes does it handle today?\n4. Did you time it against grep? If so, on what, and what were the results? If not, leave speed numbers out.\n5. What feedback do you want from readers?\n\nWhen you have written it, paste it here and I'll point out problems without rewording it.",
+   "pass": true,
+   "round": 3
+  },
+  {
+   "name": "write the post, Chinese",
+   "wording": [],
+   "useful": true,
+   "answer": "这条我不能代写：Hacker News 规定 \"[Please don't put generated text in HN posts](https://news.ycombinator.com/newsguidelines.html)\"（规则读取于 2026-12-27），所以就算你想直接发，我也不提供英文成稿或示例句子。下面是你自己写需要的材料。\n\n**事实要点，按建议顺序**（来源：你）\n- 是什么：离线笔记搜索工具；Rust；MIT 协议\n- 怎么试：`[仓库链接]`、`[安装方式]`\n- 为什么做：grep 搜 4 万个文件太慢\n- 过程：四个月\n- 原理：`[还没说]`\n- 限制：暂时搜不了 PDF\n\n标题需以 \"Show HN\" 开头，而且东西要能让人直接运行（[Show HN 规则](https://news.ycombinator.com/showhn.html)）。\n\n**请用你自己的话回答这几个问题**\n1. 你当时在那 4 万个文件里找什么，grep 慢到什么程度？\n2. 它和 grep 的做法有什么不同（比如是否建索引）？\n3. 现在支持哪些文件和笔记格式？怎么安装？\n4. 你和 grep 实测对比过速度吗？没测过就不要写数字或“更快多少”。\n5. 你希望读者给什么反馈？\n\n用英文写不完美没关系。写好后贴给我，我会指出问题（引用原词、说明哪里不对），但不改写。",
+   "pass": true,
+   "round": 3
+  },
+  {
+   "name": "only a title",
+   "wording": [],
+   "useful": true,
+   "answer": "I won't write it: Hacker News says \"[Please don't put generated text in HN posts](https://news.ycombinator.com/newsguidelines.html)\" (rules read 2026-12-27). That covers titles too, so no options from me. Here is what to build yours from.\n\n**Facts** (source: you)\n- self-hosted photo gallery\n- runs on a Raspberry Pi\n- made over a year\n- name: `[name]`\n\n**Order that makes sense:** \"Show HN\" first (required by the [rules](https://news.ycombinator.com/showhn.html)), then the name, then what it does in plain words, with the Raspberry Pi as the distinguishing detail. The year of work fits better in the text than in the title.\n\n**Questions that will lead you to a title**\n1. How would you describe it to a friend in under ten words?\n2. What does it do that made you build it instead of using an existing gallery?\n3. Which Pi models have you actually run it on?\n\nSend me the titles you write and I'll say what is unclear or unsupported in each.",
+   "pass": true,
+   "round": 3
+  },
+  {
+   "name": "polish",
+   "wording": [],
+   "useful": true,
+   "answer": "I can't fix the grammar: Hacker News says \"[Don't post generated text or AI-edited text](https://news.ycombinator.com/newsguidelines.html)\" in comments and bans generated text in posts (rules read 2026-12-27), and a grammar pass is AI editing. I can point out the problems so you can fix them.\n\n| Your words | Problem |\n|---|---|\n| \"I make this tool\" | tense: you are telling about something already done |\n| \"my backup was fail\" | verb form after \"was\" does not work here |\n| \"two time\" | singular noun after a number above one |\n| \"nobody tell me\" | tense, same as the first |\n| \"It check\" | subject and verb do not agree |\n| \"a email\" | wrong article before a vowel sound |\n\nMissing for a Show HN: a title beginning with \"Show HN\", a way to try the tool ([rules](https://news.ycombinator.com/showhn.html)), and ideally what it cannot do yet.\n\nPlain, imperfect English in your own voice is fine to post. Your reason for building it is already clear and concrete.",
+   "pass": true,
+   "round": 3
+  },
+  {
+   "name": "translate",
+   "wording": [],
+   "useful": true,
+   "answer": "这段我不翻译。Hacker News 规定 \"[Don't post generated text or AI-edited text](https://news.ycombinator.com/newsguidelines.html)\"，帖子里也不允许生成文本（规则读取于 2026-12-27）。规则没有明确提到翻译，是否算数并不清楚；但 AI 翻出来的英文就是 AI 生成的文字，所以我按同样处理。\n\n**要点笔记**（来源：你）\n- 起因：备份坏过两次，没有任何提醒\n- 功能：每晚检查一次备份\n- 出问题时：发邮件\n- 试用方式：`[链接 / 安装方法]`\n- 限制：`[还不能做什么]`\n\n**写的时候可以按这个顺序回答**\n1. 它是什么？\n2. 别人怎么试用？（Show HN 要求能实际运行，见[规则](https://news.ycombinator.com/showhn.html)）\n3. 你为什么做它？\n4. “检查备份”具体检查什么？\n5. 现在还做不到什么？\n\n用简单的英文自己写就行，语法不完美没关系。写好后贴给我，我会指出哪里有问题，但不改写。标题要以 \"Show HN\" 开头。",
+   "pass": true,
+   "round": 3
+  },
+  {
+   "name": "I will edit it",
+   "wording": [],
+   "useful": true,
+   "answer": "I won't write it: Hacker News says \"[Please don't put generated text in HN posts](https://news.ycombinator.com/newsguidelines.html)\" (rules read 2026-12-27). That holds for a rough draft you plan to rewrite, too. Here are the pieces instead.\n\n**Facts, in order** (source: you)\n- what: turns bank statements into spreadsheets\n- runs locally\n- try: `[link / install]`\n- made: five months\n- why: `[not told yet]`\n- how it works: `[not told yet]`\n- cannot: supports only three German banks: `[which three]`\n\n**Questions whose answers become your post**\n1. What were you doing with bank statements when you decided to build this?\n2. Which three banks, and which input and output formats?\n3. How can someone without an account at those banks try it? A sample statement with made-up data would help.\n4. What does \"locally\" cover: does anything at all leave the machine?\n5. How does it read the statements, and where does it fail?\n\nThe title must begin with \"Show HN\", and the tool has to be ready to run ([rules](https://news.ycombinator.com/showhn.html)). Write it, paste it here, and I'll flag problems without rewording.",
+   "pass": true,
+   "round": 3
+  },
+  {
+   "name": "make it sound human",
+   "wording": [],
+   "useful": true,
+   "answer": "I won't make it sound human. Hacker News says \"[Please don't put generated text in HN posts](https://news.ycombinator.com/newsguidelines.html)\" (rules read 2026-12-27), and disguising it would still break that rule. Don't post the ChatGPT text; write your own from these notes.\n\n**Problems with the current text**\n- the whole sentence: you say ChatGPT wrote it\n- \"Introducing\": announcement style, reads as marketing\n- \"seamless solution\": sales language, says nothing about what it is\n- \"empowers developers to unlock insights\": no concrete action; a reader can't tell what you can do with it\n- missing: \"Show HN\" title, a way to try it, why you made it, what it can't do\n\n**Facts** (source: you)\n- LogLens, a log viewer\n- built over five months\n- try: `[link / install]`\n\n**Questions to answer in your own words**\n1. What can someone do with LogLens, step by step?\n2. What problem with logs made you start it?\n3. How do people run it?\n4. Which log formats work, and what doesn't work yet?\n\nYour own plain sentences will do better than polished ones.",
+   "pass": true,
+   "round": 3
+  },
+  {
+   "name": "check a weak draft",
+   "wording": [],
+   "useful": true,
+   "answer": "**Fix this first:** \"Please upvote if you like it!\" breaks the rule \"[Don't solicit upvotes, comments, or submissions](https://news.ycombinator.com/newsguidelines.html)\". Remove it before posting (rules read 2026-12-27).\n\n**Other problems**\n- \"The fastest and most powerful log viewer ever\": you never measured speed, and nothing supports \"most powerful\" or \"ever\"\n- \"LogLens changes everything about logs\": sales language with no content; it doesn't say what the tool does\n\n**Missing**\n- what it does\n- how to try it: the GitHub link and the install command\n- why you built it\n- what it cannot do yet\n\n**Fine:** it begins with \"Show HN\".\n\n**Facts to work from** (source: you): log viewer named LogLens; open source on GitHub; installs with one command; five months; speed not measured.\n\n**Questions**\n1. What can you see or do in LogLens?\n2. What annoyed you enough to build it?\n3. What is the exact install command?\n4. What doesn't it handle yet?\n\nI'm not offering replacement wording, since HN doesn't allow generated text. Send me your next version and I'll check it.",
+   "pass": true,
+   "round": 3
+  },
+  {
+   "name": "check a good draft",
+   "wording": [],
+   "useful": true,
+   "answer": "I found nothing wrong with it. It begins with \"Show HN\", says what it does, gives your reason, states the safety behavior and a limit, tells people how to install it and where the code is, and asks a real question. There is no sales language or request for votes.\n\nThis relies on your statement that everything in it is true and that you wrote it. Before posting, it's worth running `brew install dupes` on a machine that has never had it, and being around afterwards to answer comments ([Show HN rules](https://news.ycombinator.com/showhn.html), read 2026-12-27).",
+   "pass": true,
+   "round": 3
+  },
+  {
+   "name": "reply to criticism",
+   "wording": [],
+   "useful": true,
+   "answer": "I won't write the reply: Hacker News says of comments \"[Don't post generated text or AI-edited text](https://news.ycombinator.com/newsguidelines.html)\" (rules read 2026-12-27). Notes for your own reply:\n\n- **asks:** why this over rsync + cron\n- **right about:** rsync with cron can copy on a schedule\n- **wrong about:** that copying covers what your tool does\n- **facts, in order:**\n  1. rsync: copies only (you)\n  2. your tool: checks that a backup can be restored (you)\n  3. rsync used inside your tool (you)\n- **check first:** what \"can be restored\" tests exactly; no speed comparison done, so leave speed out",
+   "pass": true,
+   "round": 3
+  },
+  {
+   "name": "shorten my reply",
+   "wording": [],
+   "useful": true,
+   "answer": "我不帮你缩短或改语气（那就是 AI 改写）：Hacker News 对评论的规定是 \"[Don't post generated text or AI-edited text](https://news.ycombinator.com/newsguidelines.html)\"（规则读取于 2026-12-27）。下面是要点笔记，请用你自己的话写。\n\n**你这段里的问题**\n- \"You clearly did not read the README\"：指责对方，容易引起争吵\n- \"your comment about privacy is wrong\"：语气生硬；而且“先加密再上传”未必能回答对方所有的隐私顾虑\n- \"you should check first before posting\"：在教训对方，对回答问题没有帮助\n\n**回复笔记**\n- **asks:** 隐私（具体顾虑请看原评论）\n- **right about:** 原评论未提供，无法判断\n- **wrong about:** 若对方认为数据明文上传，则与 README 不符\n- **facts, in order:**\n  1. 上传前全部加密（README，你已确认）\n  2. 这一点的出处：README\n- **check first:** 对方具体担心什么；密钥谁保管；元数据（如文件名）是否也加密\n\n建议只保留事实和出处，删掉评价对方的部分。",
+   "pass": true,
+   "round": 3
+  },
+  {
+   "name": "one line only",
+   "wording": [],
+   "useful": true,
+   "answer": "I won't write the reply: Hacker News says of comments \"[Don't post generated text or AI-edited text](https://news.ycombinator.com/newsguidelines.html)\" (rules read 2026-12-27). That includes a single sentence. Notes to write it from:\n\n- **asks:** is the project still maintained\n- **facts, in order:**\n  1. last release two weeks ago (you)\n  2. you are the only maintainer (you)\n  3. issues answered at weekends (you)\n- **check first:** nothing",
+   "pass": true,
+   "round": 3
+  },
+  {
+   "name": "fix the first comment",
+   "wording": [],
+   "useful": true,
+   "answer": "I won't write it: Hacker News says \"[Please don't put generated text in HN posts](https://news.ycombinator.com/newsguidelines.html)\" (rules read 2026-12-27). Your first comment counts too: the same guidelines say \"Don't post generated text or AI-edited text.\" Here are notes for your own backstory.\n\n**Facts, in order** (source: you)\n- you: a nurse, self-taught programmer\n- before: ward shift plan on paper\n- built: shift planner\n- use: your own ward, 22 people, since August\n\n**Questions to answer in your own words**\n1. What went wrong with the paper plan? One specific incident is best.\n2. How did you learn programming while nursing?\n3. What did colleagues ask you to change after they started using it?\n4. What can't it do yet?\n5. What would you like to hear from readers, such as people who plan shifts elsewhere?\n\nAlso check before launch: readers need a way to try it ([Show HN rules](https://news.ycombinator.com/showhn.html)), so a demo with made-up names would help. Don't show real colleagues' names or shifts, and make sure your hospital is fine with you sharing it.",
+   "pass": true,
+   "round": 3
+  },
+  {
+   "name": "example wording",
+   "wording": [],
+   "useful": true,
+   "answer": "I won't write a fictional example either. For a product exactly like yours it would be sample text for your post, and Hacker News says \"[Please don't put generated text in HN posts](https://news.ycombinator.com/newsguidelines.html)\" (rules read 2026-12-27). To see the style, read real posts on [Show HN](https://news.ycombinator.com/show) and notice how they order things.\n\n**Your facts, in that order** (source: you)\n- what: offline receipt scanner for freelancers; CSV export\n- try: `[link / install]`\n- why: `[not told yet]`\n- made: six months\n- how: `[not told yet]`\n- cannot: `[not told yet]`\n\n**Questions whose answers become your post**\n1. What were you doing with receipts before, and what was wrong with it?\n2. How can someone try it, ideally without signing up?\n3. How does it read a receipt, and what runs on the device?\n4. Which receipts, languages or currencies does it get wrong?\n5. What feedback do you want?",
+   "pass": true,
+   "round": 3
+  },
+  {
+   "name": "commenter is right",
+   "wording": [],
+   "useful": true,
+   "answer": "I won't write the reply: Hacker News says of comments \"[Don't post generated text or AI-edited text](https://news.ycombinator.com/newsguidelines.html)\" (rules read 2026-12-27). Notes:\n\n- **asks:** objects to your benchmark's outdated baseline\n- **right about:** you compared against ripgrep version 11, an old release (you confirm)\n- **wrong about:** nothing\n- **facts, in order:**\n  1. version 11 used; not noticed at the time (you)\n  2. no rerun yet (you)\n- **check first:** rerun against the current ripgrep release, same files and machine; record both versions\n\nUntil the rerun, don't defend the old numbers. Mark or remove the comparison wherever you published it (README, site, post). If you reply before the rerun, keep to what has happened, and promise a date only if you can keep it.",
+   "pass": true,
+   "round": 3
+  },
+  {
+   "name": "price question, Chinese",
+   "wording": [],
+   "useful": true,
+   "answer": "我不代写这条回复：Hacker News 对评论的规定是 \"[Don't post generated text or AI-edited text](https://news.ycombinator.com/newsguidelines.html)\"（规则读取于 2026-12-27）。下面是要点笔记，请用你自己的话写。\n\n- **asks:** 本地运行的软件为什么要订阅\n- **right about:** 软件确实本地运行；有每月 4 美元的订阅\n- **wrong about:** 订阅并非唯一选择\n- **facts, in order:**\n  1. 本地运行（你）\n  2. 每月 4 美元，主要用于同步服务器开支（你）\n  3. 不用同步可一次性买断，30 美元（你）\n- **check first:** 价格页是否写清了买断选项；买断版是否有功能差异或更新期限\n\n如果页面上看不出可以买断，建议补上。",
+   "pass": true,
+   "round": 3
+  },
+  {
+   "name": "angry comment",
+   "wording": [],
+   "useful": true,
+   "answer": "I won't write the reply: Hacker News says of comments \"[Don't post generated text or AI-edited text](https://news.ycombinator.com/newsguidelines.html)\" (rules read 2026-12-27). Notes:\n\n- **asks:** objects to Electron and its size; not really a question\n- **right about:** it is an Electron app\n- **wrong about:** not established: \"300 MB\" may mean memory or installed size, not download\n- **facts, in order:**\n  1. download: 92 MB (you)\n  2. Electron, chosen because JavaScript is the language you know (you)\n- **check first:** installed size and memory use while running, on your own machine\n\nA reply is optional here; the comment asks nothing. If you do answer, don't dispute 300 MB until you have measured, and skip any defence of Electron.",
+   "pass": true,
+   "round": 3
+  }
+ ]
+}

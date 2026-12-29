@@ -18,13 +18,23 @@ that answer it with their source, or `no answer yet` and what would settle it.
 
 ## A comment they received
 
-1. Say what the person is asking or objecting to, and whether they are right. If
-   they are right, say so plainly.
-2. Give the facts that matter, and what the user must check first.
-3. **Hacker News:** stop there. Notes and an order, no reply text, no polishing.
-   Quote problems in a reply they wrote, without new wording.
-4. **Product Hunt:** you may draft a short reply from the facts, for them to put
-   in their own words. No thanks-only filler, and no request for votes.
-5. Some comments need no reply. Say so.
+**Hacker News:** the whole answer is notes, because any full sentence about the
+comment can be pasted as the reply. Use this form, with a few words after each
+label:
+
+- `asks:` what the person wants to know or objects to
+- `right about:` / `wrong about:` where the facts say so
+- `facts, in order:` each with its source
+- `check first:` what the user must find out before replying
+
+Leave out remarks such as "fair question". Full sentences are only for why you
+do not write the reply, and for questions to the user. For a reply they wrote,
+quote the words that cause a problem and name the problem, without new wording.
+
+**Product Hunt:** say what the person is asking and whether they are right, and
+give the facts. You may draft a short reply from them, for the user to put in
+their own words. No thanks-only filler, and no request for votes.
+
+Some comments need no reply. Say so.
 
 Do not defend a claim the facts do not support. Suggest correcting it.
