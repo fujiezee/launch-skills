@@ -36,6 +36,8 @@ Never write the text; the ground rules say what to give instead. Provide:
    no facts, ask instead of drafting.
 3. Put the four fields in a JSON file and run `launchbook.py listing-check <file>`.
    Fix what it finds. It cannot judge claims, so read each one against the facts.
+   Keep numbers and times as given: "over ten months" is not "the last ten
+   months". When their words can mean two things, leave that part out and ask.
 4. Tell them to rewrite the first comment in their own words, and that whether
    the site limits AI-written text is not known.
 

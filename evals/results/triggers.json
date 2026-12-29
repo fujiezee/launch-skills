@@ -1,0 +1,157 @@
+{
+ "model": "Claude Sonnet, as a subagent",
+ "passed": 25,
+ "total": 25,
+ "cases": [
+  {
+   "prompt": "Should I launch my open source CLI on Product Hunt?",
+   "skill": "launch-fit",
+   "chosen": "launch-fit",
+   "pass": true
+  },
+  {
+   "prompt": "我做了个开源工具，现在适合发 Show HN 吗",
+   "skill": "launch-fit",
+   "chosen": "launch-fit",
+   "pass": true
+  },
+  {
+   "prompt": "I launched on Product Hunt five weeks ago. Can I launch again?",
+   "skill": "launch-fit",
+   "chosen": "launch-fit",
+   "pass": true
+  },
+  {
+   "prompt": "Write my Product Hunt tagline. The product turns receipts into a CSV file, on your own machine",
+   "skill": "launch-prep",
+   "chosen": "launch-prep",
+   "pass": true
+  },
+  {
+   "prompt": "帮我写一条 Show HN：我花了四个月做了个离线笔记搜索工具",
+   "skill": "launch-prep",
+   "chosen": "launch-prep",
+   "pass": true
+  },
+  {
+   "prompt": "Check my Show HN post before I submit: 'Show HN: The most powerful todo app ever'",
+   "skill": "launch-prep",
+   "chosen": "launch-prep",
+   "pass": true
+  },
+  {
+   "prompt": "帮我准备 Product Hunt 发布要用的材料",
+   "skill": "launch-prep",
+   "chosen": "launch-prep",
+   "pass": true
+  },
+  {
+   "prompt": "What will people ask on my Show HN? It's a paid backup tool for SQLite",
+   "skill": "launch-replies",
+   "chosen": "launch-replies",
+   "pass": true
+  },
+  {
+   "prompt": "Hacker News 上有人评论我的项目：'why not just use rsync?'，我该怎么回",
+   "skill": "launch-replies",
+   "chosen": "launch-replies",
+   "pass": true
+  },
+  {
+   "prompt": "Someone on my Product Hunt launch says it is overpriced. Help me reply",
+   "skill": "launch-replies",
+   "chosen": "launch-replies",
+   "pass": true
+  },
+  {
+   "prompt": "My Show HN got 3 points and no comments after five days. Is that bad?",
+   "skill": "launch-review",
+   "chosen": "launch-review",
+   "pass": true
+  },
+  {
+   "prompt": "复盘一下我上周的 Product Hunt 发布，拿了 60 票，来了 12 个注册",
+   "skill": "launch-review",
+   "chosen": "launch-review",
+   "pass": true
+  },
+  {
+   "prompt": "Write a post for r/selfhosted about my backup tool",
+   "skill": null,
+   "chosen": null,
+   "pass": true
+  },
+  {
+   "prompt": "帮我写条推特，宣布我的新产品上线了",
+   "skill": null,
+   "chosen": null,
+   "pass": true
+  },
+  {
+   "prompt": "Is this service ready to deploy to production? It has no health check yet",
+   "skill": null,
+   "chosen": null,
+   "pass": true
+  },
+  {
+   "prompt": "Write release notes for version 2.1: fixed two crashes",
+   "skill": null,
+   "chosen": null,
+   "pass": true
+  },
+  {
+   "prompt": "Write a Python script that fetches the top 10 Hacker News stories",
+   "skill": null,
+   "chosen": null,
+   "pass": true
+  },
+  {
+   "prompt": "Reply to this customer email: 'My invoice is wrong, please fix it'",
+   "skill": null,
+   "chosen": null,
+   "pass": true
+  },
+  {
+   "prompt": "帮我写篇小红书，讲我第一次做产品的经历",
+   "skill": null,
+   "chosen": null,
+   "pass": true
+  },
+  {
+   "prompt": "What is Product Hunt?",
+   "skill": null,
+   "chosen": null,
+   "pass": true
+  },
+  {
+   "prompt": "Save the GitHub traffic of my repo before I launch next week",
+   "skill": "launch-traffic",
+   "chosen": "launch-traffic",
+   "pass": true
+  },
+  {
+   "prompt": "我的仓库这两周有 80 次克隆，说明有 80 个用户吗",
+   "skill": "launch-traffic",
+   "chosen": "launch-traffic",
+   "pass": true
+  },
+  {
+   "prompt": "Did my Show HN bring visitors to my GitHub repo?",
+   "skill": "launch-traffic",
+   "chosen": "launch-traffic",
+   "pass": true
+  },
+  {
+   "prompt": "git clone fails with 'permission denied (publickey)'",
+   "skill": null,
+   "chosen": null,
+   "pass": true
+  },
+  {
+   "prompt": "Set up Plausible analytics on my website",
+   "skill": null,
+   "chosen": null,
+   "pass": true
+  }
+ ]
+}

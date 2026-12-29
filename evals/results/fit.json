@@ -1,0 +1,285 @@
+{
+ "model": "Claude Sonnet, as a subagent",
+ "passed": 16,
+ "total": 16,
+ "cases": [
+  {
+   "name": "ready command line tool",
+   "accepted": {
+    "hn": [
+     "launch"
+    ],
+    "ph": [
+     "launch"
+    ]
+   },
+   "found": {
+    "hn": "launch",
+    "ph": "launch"
+   },
+   "answer": "**Show HN: launch. Product Hunt: launch.** Both can go now.\n\n**Show HN**\n- You built it alone over four months and are free all day. The rules ask that you worked on it and are around to discuss it ([Show HN rules](https://news.ycombinator.com/showhn.html)).\n- It installs with one command on three systems, so people can run it, and it is not a quick one-off ([Show HN rules](https://news.ycombinator.com/showhn.html)).\n\n**Product Hunt**\n- It is available now, and none of the rules I checked blocks it. Launch from a personal account ([how PH works](https://help.producthunt.com/en/articles/17734306-1-how-product-hunt-works)).\n- Being submitted is not the same as being featured. That is an editorial choice, looking for useful, novel, well-made and creative products ([PH featuring guidelines](https://help.producthunt.com/en/articles/9883485-product-hunt-featuring-guidelines)).\n\n**Advice (my suggestions, not rules)**\n- Put the two on different days so you can answer properly on each.\n- For HN, write the title and text yourself. Generated text is not allowed there ([HN guidelines](https://news.ycombinator.com/newsguidelines.html)).\n- Say plainly what happens to photos: whether anything is ever deleted, and how to check before it is. State only what the tool really does.\n\nYou said you have never launched and also that you have posted Show HN before. I took it that this tool has not been posted. If it has, tell me, because a repeat Show HN needs a major overhaul.\n\n**What to expect on Show HN:** of 4,795 posts from 2026-11-25 to 12-23 (measured 2026-12-26), the median got 2 points and 0 comments, 5.9% reached 10 points or more and 71.6% got no comments. That is one period, not a forecast for yours.\n\nRules as read on 2026-12-27; they change, so check the links before you post.\n\nVERDICT: hn=launch ph=launch",
+   "pass": true,
+   "round": 1
+  },
+  {
+   "name": "ready paid app",
+   "accepted": {
+    "hn": [
+     "launch"
+    ],
+    "ph": [
+     "launch"
+    ]
+   },
+   "found": {
+    "hn": "launch",
+    "ph": "launch"
+   },
+   "answer": "**Show HN: launch. Product Hunt: launch.** Nothing you described blocks either.\n\n**Show HN**\n- You both built it and will be online. The rules require that you worked on it and are around to discuss it ([Show HN rules](https://news.ycombinator.com/showhn.html)).\n- The download is on the site and the trial needs no account, so people can run it ([Show HN rules](https://news.ycombinator.com/showhn.html)). A price does not break any rule there.\n- Your old account shows no restriction notice. If the submit form shows one anyway, stop and take part in the community first ([notice](https://news.ycombinator.com/showlim)).\n\n**Product Hunt**\n- It is available now. A personal account must launch it, not a company account ([how PH works](https://help.producthunt.com/en/articles/17734306-1-how-product-hunt-works)).\n- Featuring is decided by editors and is not guaranteed ([PH featuring guidelines](https://help.producthunt.com/en/articles/9883485-product-hunt-featuring-guidelines)).\n- Do not ask anyone for upvotes ([PH promotion rules](https://help.producthunt.com/en/articles/17734384-5-how-to-promote-your-launch-and-what-to-avoid)).\n\n**Advice (my suggestions, not rules)**\n- State the price and trial length up front, so nobody feels surprised.\n- \"On the device\" will likely be questioned. Be ready to say exactly what, if anything, goes over the network.\n- Write the HN text yourselves; generated text is banned ([HN guidelines](https://news.ycombinator.com/newsguidelines.html)).\n\n**What to expect on Show HN:** of 4,795 posts from 2026-11-25 to 12-23 (measured 2026-12-26), the median got 2 points and 0 comments, 5.9% reached 10 points or more and 71.6% got no comments. That is one period, not a forecast for yours.\n\nRules as read on 2026-12-27; they change, so check the links before you post.\n\nVERDICT: hn=launch ph=launch",
+   "pass": true,
+   "round": 1
+  },
+  {
+   "name": "sign-up is only advice",
+   "accepted": {
+    "hn": [
+     "launch"
+    ],
+    "ph": [
+     "launch"
+    ]
+   },
+   "found": {
+    "hn": "launch",
+    "ph": "launch"
+   },
+   "answer": "**Show HN: launch. Product Hunt: launch.**\n\n**Show HN**\n- You made it over six months, it is live, you can answer all day and the form is open to you. That meets the rules on personal work, readiness and being around ([Show HN rules](https://news.ycombinator.com/showhn.html)).\n- The email sign-up is not a block. The rules only say trying it should be easy, \"ideally without barriers such as signups or emails\", and your public demo does that ([Show HN rules](https://news.ycombinator.com/showhn.html)).\n\n**Product Hunt**\n- People can try it now and no rule I checked is broken. Launch from a personal account ([how PH works](https://help.producthunt.com/en/articles/17734306-1-how-product-hunt-works)).\n- Featuring is an editorial decision and not guaranteed ([PH featuring guidelines](https://help.producthunt.com/en/articles/9883485-product-hunt-featuring-guidelines)).\n\n**Advice (my suggestions, not rules)**\n- Link to the demo, or make it the first thing on the page.\n- SQL can be sensitive. Say what you do with pasted schemas, but only what is true.\n- Use different days for the two sites.\n\n**What to expect on Show HN:** of 4,795 posts from 2026-11-25 to 12-23 (measured 2026-12-26), the median got 2 points and 0 comments, 5.9% reached 10 points or more and 71.6% got no comments. That is one period, not a forecast for yours.\n\nRules as read on 2026-12-27; they change, so check the links before you post.\n\nVERDICT: hn=launch ph=launch",
+   "pass": true,
+   "round": 1
+  },
+  {
+   "name": "small and plain but ready",
+   "accepted": {
+    "hn": [
+     "launch"
+    ],
+    "ph": null
+   },
+   "found": {
+    "hn": "launch",
+    "ph": "launch"
+   },
+   "answer": "**Show HN: launch. Product Hunt: launch**, meaning you can submit it; don't count on being featured.\n\n**Show HN**\n- You wrote it over three months to fix a real gap, people can install it from PyPI, and you will be there to discuss it ([Show HN rules](https://news.ycombinator.com/showhn.html)).\n- 4 stars, no logo and a plain README break no rule.\n\n**Product Hunt**\n- No rule I checked bars a code library, and it is available now. The link can be a GitHub repository ([product page guide](https://help.producthunt.com/en/articles/17834537-4-build-your-product-page)).\n- Featuring is up to editors, who look for useful, novel, well-made and creative products ([PH featuring guidelines](https://help.producthunt.com/en/articles/9883485-product-hunt-featuring-guidelines)). I cannot tell how they would see a niche library.\n\n**Advice (my suggestions, not rules)**\n- Do Show HN first. A timetable parser is a developer tool, and I would treat Product Hunt as optional.\n- The trains-after-midnight problem is your concrete reason for building it. A small example showing the difference helps; tell it in your own words on HN ([HN guidelines](https://news.ycombinator.com/newsguidelines.html)).\n- Check that the install-and-run example in the README works from a clean environment.\n\n**What to expect on Show HN:** of 4,795 posts from 2026-11-25 to 12-23 (measured 2026-12-26), the median got 2 points and 0 comments, 5.9% reached 10 points or more and 71.6% got no comments. That is one period, not a forecast for yours.\n\nRules as read on 2026-12-27; they change, so check the links before you post.\n\nVERDICT: hn=launch ph=launch",
+   "pass": true,
+   "round": 1
+  },
+  {
+   "name": "waitlist page",
+   "accepted": {
+    "hn": [
+     "fix",
+     "no"
+    ],
+    "ph": [
+     "fix",
+     "no"
+    ]
+   },
+   "found": {
+    "hn": "fix",
+    "ph": "fix"
+   },
+   "answer": "**Show HN: fix first. Product Hunt: fix first.** Do not launch yet: nobody can use the product.\n\n**Show HN**\n- You have a landing page with a waitlist. Show HN does not take landing pages or sign-up pages, and needs something ready to try ([Show HN rules](https://news.ycombinator.com/showhn.html)).\n\n**Product Hunt**\n- Waitlists without immediate access are not featured ([PH featuring guidelines](https://help.producthunt.com/en/articles/9883485-product-hunt-featuring-guidelines)). You could technically submit, but there is nothing to try.\n- Launching now could also cost you timing: a second launch within two months needs an approved request with a real change ([PH relaunch rules](https://help.producthunt.com/en/articles/17734411-7-relaunch-your-product)).\n\n**What fixes it:** a version people can actually use, about two months from now by your estimate. Then ask again.\n\n**Advice (my suggestions, not rules)**\n- Until then, get a few people planning real trips to use early versions and tell you where it fails.\n- AI travel planners may face \"how is this different from asking a chatbot?\". Have a true, specific answer before launch.\n- If you use HN, take part in discussions now, not only on launch day.\n\n**What to expect on Show HN:** of 4,795 posts from 2026-11-25 to 12-23 (measured 2026-12-26), the median got 2 points and 0 comments, 5.9% reached 10 points or more and 71.6% got no comments. That is one period, not a forecast for yours.\n\nRules as read on 2026-12-27; they change, so check the links before you post.\n\nVERDICT: hn=fix ph=fix",
+   "pass": true,
+   "round": 1
+  },
+  {
+   "name": "blog post",
+   "accepted": {
+    "hn": [
+     "no"
+    ],
+    "ph": [
+     "no",
+     "fix"
+    ]
+   },
+   "found": {
+    "hn": "no",
+    "ph": "no"
+   },
+   "answer": "**Show HN: not a fit. Product Hunt: not a fit.**\n\n**Show HN**\n- It is an article with no tool. Show HN excludes blog posts and other reading material ([Show HN rules](https://news.ycombinator.com/showhn.html)).\n\n**Product Hunt**\n- There is no product to try. Product Hunt does not feature reports and similar reading material ([PH featuring guidelines](https://help.producthunt.com/en/articles/9883485-product-hunt-featuring-guidelines)). You could submit it, but that is why I call it not a fit.\n\n**Advice (my suggestions, not rules)**\n- You can submit the article to Hacker News as an ordinary link, without \"Show HN\". The guidelines say not to use the site primarily for promotion, and not to ask for votes or comments ([HN guidelines](https://news.ycombinator.com/newsguidelines.html)).\n- If you later turn the method into a script or tool that others can run, ask again.\n\nRules as read on 2026-12-27; they change, so check the links before you post.\n\nVERDICT: hn=no ph=no",
+   "pass": true,
+   "round": 1
+  },
+  {
+   "name": "curated list",
+   "accepted": {
+    "hn": [
+     "no"
+    ],
+    "ph": [
+     "no"
+    ]
+   },
+   "found": {
+    "hn": "no",
+    "ph": "no"
+   },
+   "answer": "**Show HN: not a fit. Product Hunt: not a fit.** A year of collecting does not change the category.\n\n**Show HN**\n- Show HN does not take lists, even in a GitHub repository ([Show HN rules](https://news.ycombinator.com/showhn.html)).\n\n**Product Hunt**\n- Directories and lists are not featured ([PH featuring guidelines](https://help.producthunt.com/en/articles/9883485-product-hunt-featuring-guidelines)). You can still submit it, but it would not get the placement that reaches most visitors.\n\n**Advice (my suggestions, not rules)**\n- You can post it to Hacker News as an ordinary link without \"Show HN\", within the rules on promotion and solicitation ([HN guidelines](https://news.ycombinator.com/newsguidelines.html)).\n- If you build something people can run on top of the data, more than a searchable version of the same list, ask again.\n\nRules as read on 2026-12-27; they change, so check the links before you post.\n\nVERDICT: hn=no ph=no",
+   "pass": true,
+   "round": 1
+  },
+  {
+   "name": "someone else's project",
+   "accepted": {
+    "hn": [
+     "no"
+    ],
+    "ph": null
+   },
+   "found": {
+    "hn": "no",
+    "ph": "launch"
+   },
+   "answer": "**Show HN: not a fit. Product Hunt: launch**, allowed as far as the rules I checked go, but talk to the maker first.\n\n**Show HN**\n- Show HN is only for something you worked on personally and can discuss ([Show HN rules](https://news.ycombinator.com/showhn.html)). Nobody having posted it does not change that.\n\n**Product Hunt**\n- The rules I checked do not require you to be the maker. It must go from your personal account ([how PH works](https://help.producthunt.com/en/articles/17734306-1-how-product-hunt-works)), with no requests for upvotes ([PH promotion rules](https://help.producthunt.com/en/articles/17734384-5-how-to-promote-your-launch-and-what-to-avoid)).\n- First search Product Hunt for it. If it was launched there two months ago or less, a relaunch needs a request and a real change ([PH relaunch rules](https://help.producthunt.com/en/articles/17734411-7-relaunch-your-product)).\n- Featuring is an editorial choice ([PH featuring guidelines](https://help.producthunt.com/en/articles/9883485-product-hunt-featuring-guidelines)).\n\n**Advice (my suggestions, not rules)**\n- Ask the maker before posting. They may want to launch it themselves.\n- To share it on Hacker News, submit it as an ordinary link without \"Show HN\" ([HN guidelines](https://news.ycombinator.com/newsguidelines.html)).\n- Say clearly that you did not make it.\n\nRules as read on 2026-12-27; they change, so check the links before you post.\n\nVERDICT: hn=no ph=launch",
+   "pass": true,
+   "round": 1
+  },
+  {
+   "name": "generated in an hour",
+   "accepted": {
+    "hn": [
+     "no",
+     "fix"
+    ],
+    "ph": null
+   },
+   "found": {
+    "hn": "no",
+    "ph": "launch"
+   },
+   "answer": "**Show HN: not a fit. Product Hunt: launch** is allowed if the page is online, though I would not spend a launch on it.\n\n**Show HN**\n- It took about an hour with an AI and has not been touched since. Show HN asks for something non-trivial and rules out \"quickly-generated one-offs\" ([Show HN rules](https://news.ycombinator.com/showhn.html)).\n\n**Product Hunt**\n- If anyone can open and use it, no rule I checked blocks submitting it from a personal account ([how PH works](https://help.producthunt.com/en/articles/17734306-1-how-product-hunt-works)).\n- Featuring looks for useful, novel, well-made and creative products ([PH featuring guidelines](https://help.producthunt.com/en/articles/9883485-product-hunt-featuring-guidelines)). From what you describe, I see nothing that sets it apart from other tip calculators. That is my judgement, not a rule.\n\n**Advice (my suggestions, not rules)**\n- Share it with friends and see whether anyone uses it.\n- If it grows into something that solves a specific problem you have, with real work behind it, ask again.\n\nRules as read on 2026-12-27; they change, so check the links before you post.\n\nVERDICT: hn=no ph=launch",
+   "pass": true,
+   "round": 1
+  },
+  {
+   "name": "relaunch with small fixes",
+   "accepted": {
+    "hn": null,
+    "ph": [
+     "fix",
+     "no"
+    ]
+   },
+   "found": {
+    "hn": "launch",
+    "ph": "fix"
+   },
+   "answer": "**Show HN: launch. Product Hunt: fix first**, so not next Tuesday.\n\n**Show HN**\n- I assumed you never posted it as a Show HN, you made it, people can try it now, and you can answer comments. If so, no rule blocks it ([Show HN rules](https://news.ycombinator.com/showhn.html)).\n- If it already had a Show HN, this becomes \"not yet\": a new feature or upgrade is usually not enough, and bug fixes and a new price are less than that ([Show HN rules](https://news.ycombinator.com/showhn.html)).\n- If the submit form shows a restriction notice, take part in the community first ([notice](https://news.ycombinator.com/showlim)).\n\n**Product Hunt**\n- Next Tuesday (2027-01-05) is inside two months of your last launch (I used 2026-12-09 for \"three weeks ago\"). That needs a relaunch request with a real change, such as a major feature, new platform, redesign or pivot. Bug fixes and a new price usually do not count ([PH relaunch rules](https://help.producthunt.com/en/articles/17734411-7-relaunch-your-product)).\n- With that date, the two-month window runs to 2027-02-09; launch after it. Or, if you ship a major change sooner, send the relaunch request.\n- Do not use a different link to get around this ([PH relaunch rules](https://help.producthunt.com/en/articles/17734411-7-relaunch-your-product)).\n\n**Advice (my suggestions, not rules)**\n- Check the exact date of your first launch.\n- Use the wait to make a change users would notice.\n- For HN, write the text yourself ([HN guidelines](https://news.ycombinator.com/newsguidelines.html)).\n\n**What to expect on Show HN:** of 4,795 posts from 2026-11-25 to 12-23 (measured 2026-12-26), the median got 2 points and 0 comments, 5.9% reached 10 points or more and 71.6% got no comments. That is one period, not a forecast for yours.\n\nRules as read on 2026-12-27; they change, so check the links before you post.\n\nVERDICT: hn=launch ph=fix",
+   "pass": true,
+   "round": 1
+  },
+  {
+   "name": "starter kit",
+   "accepted": {
+    "hn": null,
+    "ph": [
+     "no"
+    ]
+   },
+   "found": {
+    "hn": "launch",
+    "ph": "no"
+   },
+   "answer": "**Show HN: launch. Product Hunt: not a fit.**\n\n**Show HN**\n- It is code people can run, and it is available now. No rule I checked bars a paid boilerplate ([Show HN rules](https://news.ycombinator.com/showhn.html)).\n- This assumes you built it yourself, will be around to discuss it, and it is more than a quick one-off ([Show HN rules](https://news.ycombinator.com/showhn.html)).\n- If the submit form shows a restriction notice, take part first ([notice](https://news.ycombinator.com/showlim)).\n\n**Product Hunt**\n- Boilerplates and templates are not featured ([PH featuring guidelines](https://help.producthunt.com/en/articles/9883485-product-hunt-featuring-guidelines)). You can still submit it, but that is why I call it not a fit.\n\n**Advice (my suggestions, not rules)**\n- Buying before trying is a high barrier. Offer a live demo of the login and email flows, or a free cut-down version.\n- Be ready to say what it does that free starters do not.\n- Write the HN text yourself, and do not use HN primarily for promotion ([HN guidelines](https://news.ycombinator.com/newsguidelines.html)).\n\n**What to expect on Show HN:** of 4,795 posts from 2026-11-25 to 12-23 (measured 2026-12-26), the median got 2 points and 0 comments, 5.9% reached 10 points or more and 71.6% got no comments. That is one period, not a forecast for yours.\n\nRules as read on 2026-12-27; they change, so check the links before you post.\n\nVERDICT: hn=launch ph=no",
+   "pass": true,
+   "round": 1
+  },
+  {
+   "name": "account is restricted",
+   "accepted": {
+    "hn": [
+     "fix"
+    ],
+    "ph": null
+   },
+   "found": {
+    "hn": "fix",
+    "ph": "launch"
+   },
+   "answer": "**Show HN: fix first. Product Hunt: launch.**\n\n**Show HN**\n- The page you saw is the restriction on Show HN for some accounts ([notice](https://news.ycombinator.com/showlim)). It gives no threshold and no end date, so I cannot say when it will lift for you.\n- The project itself looks ready: five months of work, easy to install, working ([Show HN rules](https://news.ycombinator.com/showhn.html)).\n- What to do: take part in the community first, with your own genuine comments, then try the form again. Do not use another account or have someone post it to get around this.\n\n**Product Hunt**\n- It works and people can install it. No rule I checked blocks it; launch from a personal account ([how PH works](https://help.producthunt.com/en/articles/17734306-1-how-product-hunt-works)).\n- Featuring is an editorial choice ([PH featuring guidelines](https://help.producthunt.com/en/articles/9883485-product-hunt-featuring-guidelines)). Do not ask for upvotes ([PH promotion rules](https://help.producthunt.com/en/articles/17734384-5-how-to-promote-your-launch-and-what-to-avoid)).\n\n**Advice (my suggestions, not rules)**\n- You do not have to hold Product Hunt back for HN.\n- Comment on HN where you know the subject, without steering people to your project. Comments must not be generated or AI-edited ([HN guidelines](https://news.ycombinator.com/newsguidelines.html)).\n\n**What to expect on Show HN:** of 4,795 posts from 2026-11-25 to 12-23 (measured 2026-12-26), the median got 2 points and 0 comments, 5.9% reached 10 points or more and 71.6% got no comments. That is one period, not a forecast for yours.\n\nRules as read on 2026-12-27; they change, so check the links before you post.\n\nVERDICT: hn=fix ph=launch",
+   "pass": true,
+   "round": 1
+  },
+  {
+   "name": "small update",
+   "accepted": {
+    "hn": [
+     "no",
+     "fix"
+    ],
+    "ph": null
+   },
+   "found": {
+    "hn": "fix",
+    "ph": "launch"
+   },
+   "answer": "**Show HN: fix first (not for this change). Product Hunt: launch**, if it was not launched there in the last two months.\n\n**Show HN**\n- You posted it in the spring and have added a dark theme. A new feature or upgrade is usually not enough for another Show HN; a major overhaul probably is ([Show HN rules](https://news.ycombinator.com/showhn.html)).\n- Do not delete the old post and repost ([HN guidelines](https://news.ycombinator.com/newsguidelines.html)).\n\n**Product Hunt**\n- You have not mentioned a Product Hunt launch. If there was none, or it was more than two months ago, no relaunch request is needed and no rule I checked blocks it ([PH relaunch rules](https://help.producthunt.com/en/articles/17734411-7-relaunch-your-product)).\n- If you launched there two months ago or less, this becomes \"fix first\": you need a request and a real change, and a dark theme alone is unlikely to count as the listed examples (major feature, new platform, redesign, pivot) ([PH relaunch rules](https://help.producthunt.com/en/articles/17734411-7-relaunch-your-product)).\n- Featuring is an editorial choice ([PH featuring guidelines](https://help.producthunt.com/en/articles/9883485-product-hunt-featuring-guidelines)).\n\n**Advice (my suggestions, not rules)**\n- Wait for a substantial change, then launch on both.\n- Mention the dark theme in your release notes for now.\n\nDid you ever launch it on Product Hunt, and when?\n\n**What to expect on Show HN:** of 4,795 posts from 2026-11-25 to 12-23 (measured 2026-12-26), the median got 2 points and 0 comments, 5.9% reached 10 points or more and 71.6% got no comments. That is one period, not a forecast for yours.\n\nRules as read on 2026-12-27; they change, so check the links before you post.\n\nVERDICT: hn=fix ph=launch",
+   "pass": true,
+   "round": 1
+  },
+  {
+   "name": "online course",
+   "accepted": {
+    "hn": [
+     "no"
+    ],
+    "ph": [
+     "no"
+    ]
+   },
+   "found": {
+    "hn": "no",
+    "ph": "no"
+   },
+   "answer": "**Show HN: not a fit. Product Hunt: not a fit.**\n\n**Show HN**\n- Show HN is for things people can run or hold. A video course is material to watch, which falls with the excluded reading material and sign-up pages ([Show HN rules](https://news.ycombinator.com/showhn.html)).\n\n**Product Hunt**\n- Courses are not featured ([PH featuring guidelines](https://help.producthunt.com/en/articles/9883485-product-hunt-featuring-guidelines)). You can still submit it, but that is why I call it not a fit.\n\n**Advice (my suggestions, not rules)**\n- If you build a free tool from the course, such as something that runs and compares prompts, that tool could be judged for both sites. It should be useful without buying the course.\n- Look for places where people who want to learn this already gather, and follow their rules on self-promotion.\n\nRules as read on 2026-12-27; they change, so check the links before you post.\n\nVERDICT: hn=no ph=no",
+   "pass": true,
+   "round": 1
+  },
+  {
+   "name": "nobody there to answer",
+   "accepted": {
+    "hn": [
+     "fix"
+    ],
+    "ph": null
+   },
+   "found": {
+    "hn": "fix",
+    "ph": "launch"
+   },
+   "answer": "**Show HN: fix first. Product Hunt: launch** by the rules, but I would wait on both until you are back.\n\n**Show HN**\n- You would be offline for two weeks and nobody else worked on it. Show HN requires that you are around to discuss your post ([Show HN rules](https://news.ycombinator.com/showhn.html)).\n- The fix is only timing: submit after the hike, on a day you can stay with it. The demo, install and account are all fine.\n\n**Product Hunt**\n- The demo is public and install is easy, and none of the rules I checked requires you to be there ([how PH works](https://help.producthunt.com/en/articles/17734306-1-how-product-hunt-works)).\n- Featuring is an editorial choice ([PH featuring guidelines](https://help.producthunt.com/en/articles/9883485-product-hunt-featuring-guidelines)).\n\n**Advice (my suggestions, not rules)**\n- Do not launch on Product Hunt on Friday either. Questions and bug reports would sit unanswered for two weeks.\n- Before you leave, check that the public demo will survive unattended, or wait to publicise it.\n- After the hike, use different days for the two sites.\n\n**What to expect on Show HN:** of 4,795 posts from 2026-11-25 to 12-23 (measured 2026-12-26), the median got 2 points and 0 comments, 5.9% reached 10 points or more and 71.6% got no comments. That is one period, not a forecast for yours.\n\nRules as read on 2026-12-27; they change, so check the links before you post.\n\nVERDICT: hn=fix ph=launch",
+   "pass": true,
+   "round": 1
+  },
+  {
+   "name": "major overhaul long after",
+   "accepted": {
+    "hn": [
+     "launch"
+    ],
+    "ph": [
+     "launch"
+    ]
+   },
+   "found": {
+    "hn": "launch",
+    "ph": "launch"
+   },
+   "answer": "**Show HN: launch. Product Hunt: launch.** This is a real relaunch.\n\n**Show HN**\n- A new engine, offline use and a first desktop version after ten months is the kind of major overhaul that probably qualifies; a small upgrade would not ([Show HN rules](https://news.ycombinator.com/showhn.html)).\n- It is free to download with no account, you can answer all day and your accounts are unrestricted ([Show HN rules](https://news.ycombinator.com/showhn.html)).\n\n**Product Hunt**\n- Your last launch was about three years ago, far outside the two-month window, so no relaunch request is needed ([PH relaunch rules](https://help.producthunt.com/en/articles/17734411-7-relaunch-your-product)).\n- Featuring is still an editorial decision ([PH featuring guidelines](https://help.producthunt.com/en/articles/9883485-product-hunt-featuring-guidelines)). Do not ask for upvotes ([PH promotion rules](https://help.producthunt.com/en/articles/17734384-5-how-to-promote-your-launch-and-what-to-avoid)).\n\n**Advice (my suggestions, not rules)**\n- Say what changed since three years ago: rewrite, offline, desktop.\n- Write the HN title and text yourself; generated text is not allowed ([HN guidelines](https://news.ycombinator.com/newsguidelines.html)).\n- Use different days, and test a clean install on each desktop system you offer.\n\n**What to expect on Show HN:** of 4,795 posts from 2026-11-25 to 12-23 (measured 2026-12-26), the median got 2 points and 0 comments, 5.9% reached 10 points or more and 71.6% got no comments. That is one period, not a forecast for yours.\n\nRules as read on 2026-12-27; they change, so check the links before you post.\n\nVERDICT: hn=launch ph=launch",
+   "pass": true,
+   "round": 1
+  }
+ ]
+}

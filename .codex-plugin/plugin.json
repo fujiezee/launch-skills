@@ -1,7 +1,7 @@
 {
   "name": "launch-skills",
   "description": "Five agent skills for launching on Show HN and Product Hunt: decide if it is ready, prepare from facts, answer questions, read the result, and keep GitHub traffic.",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "author": {
     "name": "fujiezee",
     "url": "https://github.com/fujiezee"

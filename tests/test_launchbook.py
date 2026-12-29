@@ -206,7 +206,7 @@ class Repository(unittest.TestCase):
         load = lambda p: json.loads((ROOT / p).read_text(encoding="utf-8"))
         claude, codex = load(".claude-plugin/plugin.json"), load(".codex-plugin/plugin.json")
         market = load(".claude-plugin/marketplace.json")["plugins"][0]
-        self.assertEqual({claude["version"], codex["version"], market["version"]}, {"0.2.0"})
+        self.assertEqual({claude["version"], codex["version"], market["version"]}, {"0.2.1"})
         self.assertEqual({claude["name"], codex["name"], market["name"], load(".agents/plugins/marketplace.json")["plugins"][0]["name"]}, {"launch-skills"})
 
 
