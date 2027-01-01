@@ -82,6 +82,7 @@ npx skills add fujiezee/launch-skills --skill launch-fit
 - [xiaohongshu-skills](https://github.com/fujiezee/xiaohongshu-skills)：把真实经历写成小红书笔记，再从自己的数据里学习。
 - [interview-skills](https://github.com/fujiezee/interview-skills)：规划用户访谈，逐字核对原话，按人数统计大家真正做过什么。
 - [appstore-skills](https://github.com/fujiezee/appstore-skills)：提交前对照苹果审核指南检查 App，被拒后写出引用准确的回复。
+- [animated-github-readme](https://github.com/fujiezee/animated-github-readme)：把项目真实的运行结果做成会动的 README 首图，并让别人搜得到它。
 
 ## 开发
 
